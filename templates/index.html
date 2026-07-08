@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isfahan Offline Map</title>
+<link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <span class="brand-dot"></span>
+      <span class="brand-name">Isfahan <strong>Offline Map</strong></span>
+    </div>
+    <div id="search-wrap">
+      <input id="search-input" type="text" placeholder="Search for an address or place…" autocomplete="off">
+      <div id="search-results" class="hidden"></div>
+    </div>
+    <div id="hint">Click the map to drop a pin</div>
+  </header>
+
+  <div id="map"></div>
+
+  <div id="pin-panel" class="hidden">
+    <div class="pin-panel-header">
+      <span>New pin</span>
+      <button id="pin-panel-close" class="icon-btn">&times;</button>
+    </div>
+    <label>Label</label>
+    <input id="pin-label-input" type="text" placeholder="e.g. Meeting spot">
+    <label>Note (optional)</label>
+    <textarea id="pin-note-input" rows="2" placeholder="Any details…"></textarea>
+    <div class="pin-panel-actions">
+      <button id="pin-save-btn" class="btn primary">Save pin</button>
+      <button id="pin-cancel-btn" class="btn">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
